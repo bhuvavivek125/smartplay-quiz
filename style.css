@@ -15,6 +15,7 @@ body.dark-theme {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    overflow-x: hidden; /* Prevent horizontal scroll on mobile */
 }
 
 .text-primary-green {
@@ -60,13 +61,82 @@ body.dark-theme {
 .points-badge {
     background-color: rgba(255, 255, 255, 0.05);
     border: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 6px 16px;
+    padding: 6px 14px;
     border-radius: 20px;
-    font-weight: 600;
-    font-size: 0.9rem;
+    font-weight: 700;
+    font-size: 0.85rem;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+@media (max-width: 576px) {
+    .points-badge {
+        padding: 5px 10px;
+        font-size: 0.75rem;
+    }
+    .profile-icon {
+        width: 30px !important;
+        height: 30px !important;
+        font-size: 1rem !important;
+    }
+}
+
+   /* Final Responsive Refinements */
+@media (max-width: 480px) {
+    .display-4 { font-size: 2.2rem !important; }
+    .display-3 { font-size: 2.5rem !important; }
+    h2 { font-size: 1.5rem !important; }
+    h3 { font-size: 1.3rem !important; }
+    
+    .btn-lg {
+        padding: 12px 24px !important;
+        font-size: 1rem !important;
+    }
+
+    .hero-section {
+        padding-top: 2rem !important;
+        padding-bottom: 3rem !important;
+    }
+
+    .stat-card {
+        padding: 15px !important;
+    }
+
+    .ranking-row {
+        padding: 10px !important;
+        font-size: 0.85rem;
+    }
+
+    .avatar-circle {
+        width: 35px !important;
+        height: 35px !important;
+        font-size: 0.8rem !important;
+    }
+
+    .rank-num {
+        width: 30px !important;
+        font-size: 0.9rem !important;
+    }
+
+    .cookie-consent {
+        padding: 10px !important;
+    }
+
+    .cookie-consent .small {
+        font-size: 0.75rem !important;
+    }
+}
+
+/* Fix for landscape mode on small devices */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero-section {
+        padding: 2rem 0 !important;
+    }
+    .navbar {
+        padding: 0.5rem 0 !important;
+    }
 }
 
 .profile-icon {
@@ -236,6 +306,7 @@ body.dark-theme {
 ins.adsbygoogle {
     border-radius: 12px;
     overflow: hidden;
+    max-width: 100% !important; /* Ensure ads don't overflow */
 }
 
 /* Auto-hide unfilled ads but keep minimal space to prevent clumping */
@@ -410,6 +481,11 @@ ins.adsbygoogle[data-ad-status="unfilled"] {
 }
 
 @media (max-width: 768px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
     .footer-modern {
         padding: 50px 0 30px;
         text-align: center;
@@ -427,35 +503,119 @@ ins.adsbygoogle[data-ad-status="unfilled"] {
     .social-links {
         justify-content: center;
     }
+
+    .ranking-card, .podium-card, .stat-card {
+        padding: 20px 15px !important;
+    }
 }
 
-/* Extra Mobile Optimizations */
 @media (max-width: 576px) {
+    .container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .navbar-brand .logo-icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .navbar-brand span {
+        font-size: 1.1rem !important;
+    }
+
+    .points-badge {
+        padding: 4px 8px;
+        font-size: 0.7rem;
+        gap: 4px;
+    }
+    
+    .profile-icon {
+        width: 30px !important;
+        height: 30px !important;
+        font-size: 1rem !important;
+    }
+
     .hero-section .d-flex.justify-content-center {
         flex-direction: column !important;
-        padding: 0 10px;
+        gap: 12px !important;
     }
     
     .hero-section .btn {
         width: 100%;
-        margin-bottom: 10px;
-    }
-    
-    .podium-card {
-        padding: 20px 10px !important;
-        margin-top: 10px;
-    }
-    
-    .podium-card.rank-1 {
-        transform: scale(1) !important;
-        border-width: 2px !important;
-    }
-    
-    .achievement-card p {
-        font-size: 0.75rem !important;
+        margin-bottom: 0;
     }
     
     .display-4 {
         font-size: 2.2rem !important;
+        line-height: 1.2;
+    }
+
+    .stat-card {
+        padding: 15px !important;
+    }
+
+    .stat-card h3 {
+        font-size: 1.2rem !important;
+    }
+
+    .category-card {
+        padding: 16px !important;
+    }
+
+    /* Ad Modal Fixes */
+    .ad-modal-content {
+        padding: 20px 15px !important;
+        border-radius: 16px !important;
+        width: 95%;
+        max-width: none;
+    }
+
+    .close-ad-btn {
+        top: -10px !important;
+        right: -10px !important;
+        width: 32px !important;
+        height: 32px !important;
+        font-size: 1.2rem;
+    }
+
+    /* Ranking & Profile */
+    .ranking-row {
+        padding: 12px 8px !important;
+        gap: 8px !important;
+    }
+
+    .avatar-circle {
+        width: 50px !important;
+        height: 50px !important;
+        font-size: 1.1rem !important;
+    }
+
+    .achievement-card {
+        padding: 12px 8px !important;
+    }
+
+    .achievement-card h6 {
+        font-size: 0.75rem !important;
+    }
+
+    .footer-modern {
+        padding: 40px 0 20px;
+        text-align: center;
+    }
+
+    .footer-heading::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 380px) {
+    .navbar-brand span {
+        display: none; /* Hide text logo on extremely small screens to save space */
     }
 }

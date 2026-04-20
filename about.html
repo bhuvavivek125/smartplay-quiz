@@ -12,12 +12,36 @@
     <style>
         .about-hero {
             background: linear-gradient(135deg, rgba(34, 197, 94, 0.15) 0%, rgba(11, 14, 20, 1) 100%);
-            padding: 100px 0;
-            border-radius: 40px;
-            margin-bottom: 80px;
+            padding: 80px 20px;
+            border-radius: 30px;
+            margin-bottom: 50px;
             position: relative;
             overflow: hidden;
             border: 1px solid var(--border-color);
+        }
+
+        @media (max-width: 576px) {
+            .about-hero {
+                padding: 40px 15px;
+                border-radius: 20px;
+                margin-bottom: 30px;
+            }
+            .about-hero h1 {
+                font-size: 1.8rem !important;
+            }
+            .mission-card {
+                padding: 25px 20px !important;
+            }
+            .stats-section {
+                padding: 30px 15px !important;
+                border-radius: 20px !important;
+            }
+            .stat-number {
+                font-size: 2rem !important;
+            }
+            .display-3 {
+                font-size: 2rem !important;
+            }
         }
 
         .about-hero::before {
@@ -75,10 +99,19 @@
                 <div class="logo-icon"><i class="bi bi-lightning-charge-fill"></i></div>
                 <span class="fw-bold fs-4">QuizProfitHub</span>
             </a>
+            <div class="d-flex align-items-center gap-2 gap-md-3 ms-auto me-2 me-lg-0 order-lg-3">
+                <div class="points-badge">
+                    <i class="bi bi-trophy-fill text-warning"></i> <span id="wallet-balance">0</span>
+                </div>
+                <a href="profile.html" class="profile-icon text-decoration-none">
+                    <i class="bi bi-person-fill"></i>
+                </a>
+            </div>
+
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
                 <ul class="navbar-nav mx-auto">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="index.html#categories">Categories</a></li>
@@ -87,14 +120,6 @@
                     <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
                 </ul>
-                <div class="d-flex align-items-center gap-3">
-                    <div class="points-badge">
-                        <i class="bi bi-trophy-fill text-warning"></i> <span id="wallet-balance">0</span>
-                    </div>
-                    <a href="profile.html" class="profile-icon text-decoration-none">
-                        <i class="bi bi-person-fill"></i>
-                    </a>
-                </div>
             </div>
         </div>
     </nav>

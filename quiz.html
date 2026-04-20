@@ -28,8 +28,21 @@
             border: 1px solid var(--border-color);
             max-width: 600px;
             width: 100%;
-            margin: auto;
+            margin: 0 auto;
             position: relative;
+        }
+
+        @media (max-width: 576px) {
+            .quiz-card {
+                padding: 16px;
+                border-radius: 12px;
+            }
+
+            .option-btn {
+                padding: 12px 15px;
+                font-size: 0.95rem;
+                margin-bottom: 10px;
+            }
         }
 
         .option-btn {
@@ -86,9 +99,21 @@
             align-items: center;
             font-size: 12px;
             font-weight: bold;
-            color: transparent;
+            color: rgba(255, 255, 255, 0.3);
             border: 1px solid rgba(255, 255, 255, 0.1);
             transition: all 0.3s;
+        }
+
+        @media (max-width: 576px) {
+            .progress-tracker {
+                gap: 5px;
+            }
+
+            .tracker-dot {
+                width: 26px;
+                height: 26px;
+                font-size: 10px;
+            }
         }
 
         .tracker-dot.active {
@@ -176,10 +201,19 @@
                 <div class="logo-icon"><i class="bi bi-lightning-charge-fill"></i></div>
                 <span class="fw-bold fs-4">QuizProfitHub</span>
             </a>
+            <div class="d-flex align-items-center gap-2 gap-md-3 ms-auto me-2 me-lg-0 order-lg-3">
+                <div class="points-badge">
+                    <i class="bi bi-trophy-fill text-warning"></i> <span id="wallet-balance">0</span>
+                </div>
+                <a href="profile.html" class="profile-icon text-decoration-none">
+                    <i class="bi bi-person-fill"></i>
+                </a>
+            </div>
+
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
                 <ul class="navbar-nav mx-auto">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="index.html#categories">Categories</a></li>
@@ -188,14 +222,6 @@
                     <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
                 </ul>
-                <div class="d-flex align-items-center gap-3">
-                    <div class="points-badge">
-                        <i class="bi bi-trophy-fill text-warning"></i> <span id="wallet-balance">0</span>
-                    </div>
-                    <a href="profile.html" class="profile-icon text-decoration-none">
-                        <i class="bi bi-person-fill"></i>
-                    </a>
-                </div>
             </div>
         </div>
     </nav>
@@ -365,7 +391,7 @@
             const moneyEarned = localStorage.getItem('moneyEarned') || '0';
             const balElement = document.getElementById('wallet-balance');
             if (balElement) balElement.innerText = moneyEarned;
-            
+
             // Show ad eagerly when category opens
             const adModal = document.getElementById('adModal');
             if (adModal) {

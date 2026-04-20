@@ -22,6 +22,31 @@
             height: 100%;
             color: #000;
         }
+
+        @media (max-width: 992px) {
+            .contact-info-panel {
+                padding: 30px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .p-5 {
+                padding: 20px !important;
+            }
+            .contact-info-panel {
+                padding: 30px 20px;
+            }
+            .contact-info-panel h2 {
+                font-size: 1.5rem !important;
+                margin-bottom: 25px !important;
+            }
+            .info-item {
+                margin-bottom: 20px;
+            }
+            .display-4 {
+                font-size: 2.2rem !important;
+            }
+        }
         .info-item {
             display: flex;
             align-items: center;
@@ -78,10 +103,19 @@
                 <div class="logo-icon"><i class="bi bi-lightning-charge-fill"></i></div>
                 <span class="fw-bold fs-4">QuizProfitHub</span>
             </a>
+            <div class="d-flex align-items-center gap-2 gap-md-3 ms-auto me-2 me-lg-0 order-lg-3">
+                <div class="points-badge">
+                    <i class="bi bi-trophy-fill text-warning"></i> <span id="wallet-balance">0</span>
+                </div>
+                <a href="profile.html" class="profile-icon text-decoration-none">
+                    <i class="bi bi-person-fill"></i>
+                </a>
+            </div>
+
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
                 <ul class="navbar-nav mx-auto">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="index.html#categories">Categories</a></li>
@@ -90,14 +124,6 @@
                     <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
                     <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
                 </ul>
-                <div class="d-flex align-items-center gap-3">
-                    <div class="points-badge">
-                        <i class="bi bi-trophy-fill text-warning"></i> <span id="wallet-balance">0</span>
-                    </div>
-                    <a href="profile.html" class="profile-icon text-decoration-none">
-                        <i class="bi bi-person-fill"></i>
-                    </a>
-                </div>
             </div>
         </div>
     </nav>

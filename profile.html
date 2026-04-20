@@ -21,10 +21,19 @@
                 <div class="logo-icon"><i class="bi bi-lightning-charge-fill"></i></div>
                 <span class="fw-bold fs-4">QuizProfitHub</span>
             </a>
+            <div class="d-flex align-items-center gap-2 gap-md-3 ms-auto me-2 me-lg-0 order-lg-3">
+                <div class="points-badge">
+                    <i class="bi bi-trophy-fill text-warning"></i> <span id="wallet-balance">0</span>
+                </div>
+                <a href="profile.html" class="profile-icon text-decoration-none">
+                    <i class="bi bi-person-fill"></i>
+                </a>
+            </div>
+
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
                 <ul class="navbar-nav mx-auto">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="index.html#categories">Categories</a></li>
@@ -33,14 +42,6 @@
                     <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
                 </ul>
-                <div class="d-flex align-items-center gap-3">
-                    <div class="points-badge">
-                        <i class="bi bi-trophy-fill text-warning"></i> <span id="wallet-balance">0</span>
-                    </div>
-                    <a href="profile.html" class="profile-icon text-decoration-none">
-                        <i class="bi bi-person-fill"></i>
-                    </a>
-                </div>
             </div>
         </div>
     </nav>
@@ -63,8 +64,9 @@
             <div
                 class="d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-4">
                 <div class="d-flex align-items-center gap-4">
-                    <div class="avatar-circle bg-success text-dark fw-bold fs-2 d-flex align-items-center justify-content-center"
-                        id="user-initials" style="width: 100px; height: 100px; border-radius: 50%;">PL</div>
+                    <div class="avatar-circle bg-success text-dark fw-bold d-flex align-items-center justify-content-center"
+                        id="user-initials" style="width: 80px; height: 80px; border-radius: 50%; font-size: 1.5rem;">PL
+                    </div>
                     <div>
                         <div class="d-flex align-items-center gap-2 mb-1">
                             <h2 class="fw-bold mb-0" id="user-display-name">Player</h2>
@@ -148,21 +150,21 @@
                     </div>
 
                     <div class="row g-3">
-                        <div class="col-4">
+                        <div class="col-md-4 col-6">
                             <div class="achievement-card locked">
                                 <div class="achievement-icon text-danger">🎯</div>
                                 <h6 class="fw-bold mb-1 small">First Steps</h6>
                                 <p class="text-secondary mb-0" style="font-size: 0.7rem;">Complete your first quiz</p>
                             </div>
                         </div>
-                        <div class="col-4">
+                        <div class="col-md-4 col-6">
                             <div class="achievement-card locked">
                                 <div class="achievement-icon text-warning">⭐</div>
                                 <h6 class="fw-bold mb-1 small">Perfectionist</h6>
                                 <p class="text-secondary mb-0" style="font-size: 0.7rem;">Score 100% on any quiz</p>
                             </div>
                         </div>
-                        <div class="col-4">
+                        <div class="col-md-4 col-6">
                             <div class="achievement-card locked">
                                 <div class="achievement-icon text-warning">🏆</div>
                                 <h6 class="fw-bold mb-1 small">Quiz Master</h6>
@@ -170,21 +172,21 @@
                             </div>
                         </div>
 
-                        <div class="col-4">
+                        <div class="col-md-4 col-6">
                             <div class="achievement-card locked">
                                 <div class="achievement-icon text-danger">🔥</div>
                                 <h6 class="fw-bold mb-1 small">On Fire</h6>
                                 <p class="text-secondary mb-0" style="font-size: 0.7rem;">Maintain a 3-day streak</p>
                             </div>
                         </div>
-                        <div class="col-4">
+                        <div class="col-md-4 col-6">
                             <div class="achievement-card locked">
                                 <div class="achievement-icon text-warning">💪</div>
                                 <h6 class="fw-bold mb-1 small">Week Warrior</h6>
                                 <p class="text-secondary mb-0" style="font-size: 0.7rem;">Maintain a 7-day streak</p>
                             </div>
                         </div>
-                        <div class="col-4">
+                        <div class="col-md-4 col-6">
                             <div class="achievement-card locked">
                                 <div class="achievement-icon text-success">💰</div>
                                 <h6 class="fw-bold mb-1 small">Point Collector</h6>
@@ -192,21 +194,21 @@
                             </div>
                         </div>
 
-                        <div class="col-4">
+                        <div class="col-md-4 col-6">
                             <div class="achievement-card locked">
                                 <div class="achievement-icon text-info">💎</div>
                                 <h6 class="fw-bold mb-1 small">High Roller</h6>
                                 <p class="text-secondary mb-0" style="font-size: 0.7rem;">Earn 5,000 total points</p>
                             </div>
                         </div>
-                        <div class="col-4">
+                        <div class="col-md-4 col-6">
                             <div class="achievement-card locked">
                                 <div class="achievement-icon text-warning">🌟</div>
                                 <h6 class="fw-bold mb-1 small">Rising Star</h6>
                                 <p class="text-secondary mb-0" style="font-size: 0.7rem;">Reach Level 5</p>
                             </div>
                         </div>
-                        <div class="col-4">
+                        <div class="col-md-4 col-6">
                             <div class="achievement-card locked">
                                 <div class="achievement-icon text-warning">👑</div>
                                 <h6 class="fw-bold mb-1 small">Quiz Legend</h6>
@@ -214,7 +216,7 @@
                             </div>
                         </div>
 
-                        <div class="col-4">
+                        <div class="col-md-4 col-6">
                             <div class="achievement-card locked">
                                 <div class="achievement-icon text-info">🗺️</div>
                                 <h6 class="fw-bold mb-1 small">Explorer</h6>
