@@ -251,10 +251,8 @@
             <h2 class="result-title">Quiz Complete! 🎉</h2>
             <p class="text-secondary fw-semibold mb-3">Here is how you performed:</p>
 
-            <div class="w-100 mb-4 text-center">
-                <ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-4319497206611288"
-                    data-ad-slot="5455325084" data-ad-format="auto" data-full-width-responsive="true"></ins>
-                <script> (adsbygoogle = window.adsbygoogle || []).push({}); </script>
+            <div id="dynamic-result-ad" class="w-100 mb-4 text-center">
+                <!-- Ad injected here -->
             </div>
 
             <div class="score-circle">
@@ -359,6 +357,15 @@
                 clearInterval(msgInterval);
                 loadingCard.style.display = 'none';
                 resultCard.style.display = 'block';
+
+                // Trigger ad inside result card after it becomes visible
+                const resAdContainer = document.getElementById('dynamic-result-ad');
+                if (resAdContainer) {
+                    resAdContainer.innerHTML = `<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4319497206611288" data-ad-slot="5455325084" data-ad-format="auto" data-full-width-responsive="true"></ins>`;
+                    try {
+                        (window.adsbygoogle = window.adsbygoogle || []).push({});
+                    } catch (e) { }
+                }
 
                 const score = parseInt(localStorage.getItem('quizScore') || '0');
                 const totalQ = parseInt(localStorage.getItem('totalQuestions') || '5');
